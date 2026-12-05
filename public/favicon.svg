@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ananya &amp; Arjun Royal Wedding Monogram">
+  <defs>
+    <radialGradient id="sealBg" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#8b182c" />
+      <stop offset="52%" stop-color="#4e0c18" />
+      <stop offset="100%" stop-color="#26050c" />
+    </radialGradient>
+    <linearGradient id="goldGrad" gradientUnits="userSpaceOnUse" x1="70" y1="70" x2="442" y2="442">
+      <stop offset="0%" stop-color="#fae6ad" />
+      <stop offset="35%" stop-color="#e2be69" />
+      <stop offset="70%" stop-color="#c6963b" />
+      <stop offset="100%" stop-color="#f2d992" />
+    </linearGradient>
+  </defs>
+
+  <!-- Royal Wax Medallion Base -->
+  <circle cx="256" cy="256" r="244" fill="url(#sealBg)" />
+  <circle cx="256" cy="256" r="234" fill="none" stroke="url(#goldGrad)" stroke-width="10" />
+  <circle cx="256" cy="256" r="212" fill="none" stroke="#d4ab55" stroke-width="2.5" stroke-opacity="0.72" />
+
+  <!-- Subtle Cardinal Diamond Accents -->
+  <g fill="#d4ab55" opacity="0.88">
+    <polygon points="256,34 264,44 256,54 248,44" />
+    <polygon points="256,458 264,468 256,478 248,468" />
+    <polygon points="34,256 44,248 54,256 44,264" />
+    <polygon points="458,256 468,248 478,256 468,264" />
+  </g>
+
+  <!-- Crown Lotus Motif -->
+  <g fill="url(#goldGrad)">
+    <path d="M256 80 C267 102 269 122 256 140 C243 122 245 102 256 80 Z" />
+    <path d="M249 140 C226 134 213 118 218 102 C234 107 245 121 249 140 Z" />
+    <path d="M263 140 C286 134 299 118 294 102 C278 107 267 121 263 140 Z" />
+    <path d="M214 151 Q256 163 298 151" fill="none" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <!-- Classical Serif Monogram: A & A -->
+  <g fill="url(#goldGrad)">
+    <!-- Left A -->
+    <path d="
+      M144 202 L158 202 L199 332 L210 336 L210 342 L169 342 L169 336 L180 332
+      L167 292 L125 292 L113 332 L125 336 L125 342 L91 342 L91 336 L101 332 Z
+      M147 222 L129 281 L163 281 Z
+    " fill-rule="evenodd" />
+
+    <!-- Right A -->
+    <path d="
+      M354 202 L368 202 L409 332 L420 336 L420 342 L379 342 L379 336 L390 332
+      L377 292 L335 292 L323 332 L335 336 L335 342 L301 342 L301 336 L311 332 Z
+      M357 222 L339 281 L373 281 Z
+    " fill-rule="evenodd" />
+
+    <!-- Graceful Classic Ampersand -->
+    <path d="
+      M275 304 L289 304 L289 309 L283 311 C281 318 278 324 274 329
+      C278 334 282 336 286 336 C288 336 290 336 292 335 L293 341
+      C289 343 285 344 281 344 C275 344 270 341 265 336
+      C259 341 251 344 242 344 C229 344 220 335 220 323
+      C220 313 227 305 239 299 C234 292 232 286 232 280
+      C232 269 241 261 253 261 C264 261 271 268 271 277
+      C271 285 265 291 254 297 L268 317 C272 313 274 309 275 304 Z
+      M252 269 C246 269 242 273 242 279 C242 284 245 289 249 294
+      C257 289 261 284 261 278 C261 272 257 269 252 269 Z
+      M244 304 C236 309 231 315 231 322 C231 330 237 336 246 336
+      C252 336 257 334 261 329 L244 304 Z
+    " fill-rule="evenodd" />
+  </g>
+
+  <!-- Bottom Flourish -->
+  <g stroke="url(#goldGrad)" fill="none" stroke-width="3.5" stroke-linecap="round">
+    <path d="M174 388 H234 M278 388 H338" />
+    <polygon points="256,381 263,388 256,395 249,388" fill="url(#goldGrad)" stroke="none" />
+  </g>
+</svg>
